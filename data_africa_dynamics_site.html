@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Data Africa Dynamics SAS — conseil financier, intermédiation commerciale, négoce de matières premières et métaux précieux, solutions technologiques numériques.">
+  <meta name="theme-color" content="#10243a">
+  <title>Data Africa Dynamics SAS | Business & Digital Solutions</title>
+  <style>
+    :root{--navy:#10243a;--blue:#183d5b;--gold:#c7a45b;--ink:#172536;--muted:#637184;--paper:#f5f7fa;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:rgba(16,36,58,.97);color:white;position:sticky;top:0;z-index:5;border-bottom:1px solid #ffffff20}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:.04em;font-size:1rem}.brand span{color:var(--gold)}
+    nav{display:flex;gap:22px;align-items:center;font-size:.9rem}nav a{opacity:.9}nav a:hover{color:var(--gold)}
+    .lang{background:transparent;border:1px solid #c7a45b;color:#c7a45b;border-radius:5px;padding:7px 10px;font-weight:700;cursor:pointer}.menu{display:none;background:none;border:1px solid #ffffff55;color:white;padding:8px 12px;border-radius:8px}
+    .hero{background:linear-gradient(115deg,rgba(9,25,42,.96),rgba(19,58,83,.87)),radial-gradient(circle at 80% 20%,#c7a45b55,transparent 35%);color:white;padding:112px 0 104px}
+    .eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:.16em;font-size:.78rem}
+    h1{font-size:clamp(2.4rem,5vw,4.7rem);line-height:1.08;max-width:850px;margin:18px 0}
+    .hero p{font-size:1.12rem;color:#d9e2eb;max-width:690px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:13px 21px;border-radius:5px;font-weight:700}.primary{background:var(--gold);color:#14283b}.secondary{border:1px solid #ffffff80;color:white}
+    section{padding:82px 0}.section-head{max-width:720px;margin-bottom:36px}.section-head h2{font-size:clamp(1.9rem,3vw,2.8rem);line-height:1.15;margin:10px 0 14px;color:var(--navy)}.section-head p{color:var(--muted);margin:0}
+    .about{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}.about-panel{background:var(--navy);color:white;padding:34px;border-radius:10px;min-height:260px;display:flex;flex-direction:column;justify-content:center}.about-panel strong{font-size:1.6rem;color:var(--gold);margin-bottom:10px}
+    .services{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:white;padding:28px;border:1px solid #e7ebf0;border-radius:9px}.num{color:var(--gold);font-weight:800;letter-spacing:.12em}.card h3{color:var(--navy);font-size:1.2rem;margin:10px 0}.card p{color:var(--muted);margin:0}
+    .approach{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.approach article{border-top:3px solid var(--gold);padding:20px 4px}.approach h3{color:var(--navy);margin:8px 0}
+    .cta{background:var(--navy);color:white;text-align:center}.cta h2{font-size:clamp(1.9rem,3vw,2.7rem);margin:0 0 12px}.cta p{color:#d3dce6;max-width:650px;margin:0 auto 24px}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}.contact-box{background:var(--paper);padding:28px;border-radius:8px}.contact-box p{color:var(--muted)}
+    footer{background:#0b1b2b;color:#d6dee7;padding:28px 0;font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.disclaimer{font-size:.82rem;color:#718094;margin-top:22px}
+    @media(max-width:760px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:var(--navy);padding:18px 4%;flex-direction:column;align-items:flex-start}.nav.open nav{display:flex}.menu{display:block}.hero{padding:82px 0}.about,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.approach{grid-template-columns:1fr;gap:8px}section{padding:62px 0}}
+  .lang{margin-left:4px}@media(max-width:760px){.lang{margin-top:8px}}\n  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav" id="nav">
+    <a class="brand" href="#accueil">DATA AFRICA <span>DYNAMICS</span> SAS</a>
+    <button class="menu" aria-label="Ouvrir le menu" onclick="document.getElementById('nav').classList.toggle('open')">Menu</button>
+    <nav>
+      <a href="#accueil" data-fr="Accueil" data-en="Home">Accueil</a><a href="#apropos" data-fr="À propos" data-en="About">À propos</a><a href="#services" data-fr="Expertises" data-en="Expertise">Expertises</a><a href="#approche" data-fr="Notre approche" data-en="Our approach">Notre approche</a><a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+      <button class="lang" type="button" onclick="setLang(currentLang==='fr'?'en':'fr')" aria-label="Switch language">EN</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="accueil">
+    <div class="wrap">
+      <div class="eyebrow" data-fr="Conseil · Intermédiation · Technologie" data-en="Advisory · Brokerage · Technology">Conseil · Intermédiation · Technologie</div>
+      <h1 data-fr="Connecter les marchés. Faire avancer les opportunités." data-en="Connecting markets. Moving opportunities forward.">Connecter les marchés. Faire avancer les opportunités.</h1>
+      <p data-fr="Data Africa Dynamics SAS accompagne les organisations dans leurs réflexions financières, leurs relations commerciales et leur transformation numérique, avec une approche structurée et tournée vers l’Afrique et l’international." data-en="Data Africa Dynamics SAS supports organizations with financial advisory, business relationships and digital transformation through a structured approach focused on African and international markets.">Data Africa Dynamics SAS accompagne les organisations dans leurs réflexions financières, leurs relations commerciales et leur transformation numérique, avec une approche structurée et tournée vers l’Afrique et l’international.</p>
+      <div class="actions"><a class="btn primary" href="#services" data-fr="Découvrir nos expertises" data-en="Explore our expertise">Découvrir nos expertises</a><a class="btn secondary" href="#contact" data-fr="Nous contacter" data-en="Contact us">Nous contacter</a></div>
+    </div>
+  </section>
+
+  <section id="apropos">
+    <div class="wrap about">
+      <div>
+        <div class="eyebrow" data-fr="Qui sommes-nous ?" data-en="Who we are">Qui sommes-nous ?</div>
+        <div class="section-head"><h2 data-fr="Une vision transversale des affaires et du numérique" data-en="A cross-sector vision of business and digital technology">Une vision transversale des affaires et du numérique</h2><p>Data Africa Dynamics SAS intervient à la croisée du conseil, des échanges commerciaux et des technologies numériques. Notre ambition est de faciliter les connexions professionnelles et d'aider nos clients à aborder leurs projets avec clarté, méthode et responsabilité.</p></div>
+      </div>
+      <div class="about-panel"><strong data-fr="Notre ambition" data-en="Our ambition">Notre ambition</strong><div>Développer des relations d'affaires solides et des solutions adaptées aux réalités des marchés africains et internationaux.</div></div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Nos domaines d'intervention</div><h2 data-fr="Des expertises complémentaires" data-en="Complementary areas of expertise">Des expertises complémentaires</h2><p>Un accompagnement professionnel organisé autour de quatre pôles d'activité.</p></div>
+      <div class="cards">
+        <article class="card"><div class="num">01 / CONSEIL</div><h3 data-fr="Conseil financier" data-en="Financial advisory">Conseil financier</h3><p>Appui à la réflexion financière, analyse des besoins, structuration de projets et accompagnement dans l'évaluation des options de financement.</p></article>
+        <article class="card"><div class="num">02 / RELATIONS D'AFFAIRES</div><h3 data-fr="Intermédiation commerciale" data-en="Commercial brokerage">Intermédiation commerciale</h3><p>Mise en relation de partenaires, facilitation des échanges et accompagnement des démarches commerciales dans un cadre professionnel transparent.</p></article>
+        <article class="card"><div class="num">03 / COMMERCE</div><h3 data-fr="Négoce de matières premières et métaux précieux" data-en="Trading in commodities and precious metals">Négoce de matières premières et métaux précieux</h3><p>Accompagnement et facilitation d'opérations commerciales portant sur les matières premières et les métaux précieux, sous réserve des autorisations et obligations réglementaires applicables.</p></article>
+        <article class="card"><div class="num">04 / INNOVATION</div><h3 data-fr="Solutions technologiques numériques" data-en="Digital technology solutions">Solutions technologiques numériques</h3><p>Conseil et accompagnement dans l'adoption de solutions numériques destinées à améliorer les processus, les services et la performance des organisations.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="approche">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow" data-fr="Nos principes" data-en="Our principles">Nos principes</div><h2 data-fr="Une approche fondée sur la confiance" data-en="An approach built on trust">Une approche fondée sur la confiance</h2><p>La qualité des relations et la rigueur des démarches sont au cœur de notre manière de travailler.</p></div>
+      <div class="approach">
+        <article><div class="num">01</div><h3>Écoute et compréhension</h3><p>Prendre le temps de comprendre les objectifs, les contraintes et le contexte de chaque projet.</p></article>
+        <article><div class="num">02</div><h3>Clarté et méthode</h3><p>Définir un cadre de travail clair, des échanges documentés et des attentes partagées.</p></article>
+        <article><div class="num">03</div><h3>Responsabilité</h3><p>Agir avec professionnalisme et tenir compte des exigences légales, éthiques et réglementaires.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap"><h2 data-fr="Parlons de votre prochain projet." data-en="Let’s talk about your next project.">Parlons de votre prochain projet.</h2><p>Vous souhaitez échanger sur un besoin de conseil, une opportunité commerciale ou un projet numérique ? Contactez Data Africa Dynamics SAS.</p><a class="btn primary" href="#contact">Prendre contact</a></div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow" data-fr="Contact" data-en="Contact">Contact</div><h2 data-fr="Entrons en relation" data-en="Get in touch">Entrons en relation</h2><p>Les coordonnées ci-dessous sont à compléter avant la publication du site.</p></div>
+      <div class="contact-grid">
+        <div><h3>Data Africa Dynamics SAS</h3><p>Conseil financier · Intermédiation commerciale · Négoce · Solutions numériques</p></div>
+        <div class="contact-box"><p><strong>Pays :</strong> Sénégal</p><p><strong>Téléphone / WhatsApp :</strong> <a href="https://wa.me/221778703044">+221 77 870 30 44</a></p><p><strong>E-mail :</strong> <a href="mailto:Dafricadynamics@gmail.com">Dafricadynamics@gmail.com</a></p><p><strong>Localisation :</strong> Sénégal</p></div>
+      </div>
+      <p class="disclaimer">Les informations présentées sur ce site sont générales et ne constituent ni une offre d'investissement, ni un conseil financier personnalisé, ni une sollicitation à effectuer une transaction. Toute activité réglementée est exercée uniquement dans le respect des autorisations et obligations applicables.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><div>© <span id="year"></span> Data Africa Dynamics SAS. Tous droits réservés.</div><div>Site vitrine institutionnel</div></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+let currentLang='fr';
+const translations = {
+  en: {
+    'Appui à la réflexion financière, analyse des besoins, structuration de projets et accompagnement dans l’évaluation des options de financement.':'Support with financial planning, needs analysis, project structuring and assessment of financing options.',
+    'Mise en relation de partenaires, facilitation des échanges et accompagnement des démarches commerciales dans un cadre professionnel transparent.':'Connecting partners, facilitating exchanges and supporting commercial processes within a transparent professional framework.',
+    'Accompagnement et facilitation d’opérations commerciales portant sur les matières premières et les métaux précieux, sous réserve des autorisations et obligations réglementaires applicables.':'Support and facilitation of commercial transactions involving commodities and precious metals, subject to applicable authorizations and regulatory requirements.',
+    'Conseil et accompagnement dans l’adoption de solutions numériques destinées à améliorer les processus, les services et la performance des organisations.':'Advisory and support for adopting digital solutions designed to improve organizational processes, services and performance.',
+    'La qualité des relations et la rigueur des démarches sont au cœur de notre manière de travailler.':'Strong relationships and rigorous processes are at the heart of how we work.',
+    'Prendre le temps de comprendre les objectifs, les contraintes et le contexte de chaque projet.':'Taking the time to understand each project’s objectives, constraints and context.',
+    'Définir un cadre de travail clair, des échanges documentés et des attentes partagées.':'Establishing a clear working framework, documented exchanges and shared expectations.',
+    'Agir avec professionnalisme et tenir compte des exigences légales, éthiques et réglementaires.':'Acting professionally while taking legal, ethical and regulatory requirements into account.',
+    'Vous souhaitez échanger sur un besoin de conseil, une opportunité commerciale ou un projet numérique ? Contactez Data Africa Dynamics SAS.':'Would you like to discuss an advisory need, a business opportunity or a digital project? Contact Data Africa Dynamics SAS.',
+    'Les coordonnées ci-dessous sont à compléter avant la publication du site.':'The contact details below should be completed before the website is published.',
+    'Conseil financier · Intermédiation commerciale · Négoce · Solutions numériques':'Financial advisory · Commercial brokerage · Trading · Digital solutions',
+    'Site vitrine institutionnel':'Corporate website'
+  }
+};
+function setLang(lang){
+  currentLang=lang;
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-fr][data-en]').forEach(el=>el.textContent=el.dataset[lang]);
+  document.querySelectorAll('p').forEach(el=>{if(translations.en[el.textContent])el.textContent=translations.en[el.textContent];});
+  const toggle=document.querySelector('.lang'); if(toggle) toggle.textContent=lang==='fr'?'EN':'FR';
+  if(lang==='fr') location.reload();
+}
+</script>
+</body>
+</html>
